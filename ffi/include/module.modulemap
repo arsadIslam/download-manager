@@ -1,0 +1,4 @@
+module DownloadManagerFFI {
+    header "download_manager_v1.h"
+    export *
+}

@@ -1,0 +1,17 @@
+[workspace]
+members = ["core", "ffi"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+publish = false
+
+[workspace.dependencies]
+download-manager-core = { path = "core" }
+reqwest = { version = "=0.13.5", default-features = false, features = ["rustls"] }
+sha2 = { version = "=0.11.3", default-features = false }
+thiserror = { version = "=2.0.21", default-features = false, features = ["std"] }
+tokio = { version = "=1.54.1", default-features = false, features = ["rt", "sync", "time"] }
+tracing = { version = "=0.1.44", default-features = false, features = ["std"] }
